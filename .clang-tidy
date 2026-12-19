@@ -1,0 +1,5 @@
+---
+Checks: '-*,clang-analyzer-core.CallAndMessage,bugprone-suspicious-semicolon'
+ExtraArgsBefore:
+  - '-fplugin=./loader.so'
+...
